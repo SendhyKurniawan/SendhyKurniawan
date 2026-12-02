@@ -10,6 +10,9 @@ Full-stack developer building web apps, AI tools and games — mostly **Laravel*
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
 ![Filament](https://img.shields.io/badge/Filament-FDAE4B?style=flat&logo=laravel&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
+![Gin](https://img.shields.io/badge/Gin-008ECF?style=flat&logo=gin&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
@@ -25,6 +28,7 @@ Most of my client work is private. Case studies are on [my website](https://kurn
 
 | Project | What it is |
 |---------|------------|
+| 🎫 [Ticketing API](https://github.com/SendhyKurniawan/ticketing-api) | REST API for an internal helpdesk with a handler → service → repository structure, unit tests, Docker and CI. Go, Gin, PostgreSQL. |
 | 🔍 [Hoax Detector](https://github.com/SendhyKurniawan/HoaxDetector) | Checks news links and images for hoaxes: scrapes or OCRs the claim, searches for evidence, and has a local LLM give a verdict with sources. FastAPI + React. |
 | 🐉 [AI Dungeon Master](https://github.com/SendhyKurniawan/ai-dungeon-master) | Multiplayer text-based D&D with a local LLM as the Dungeon Master. FastAPI, Socket.IO, Docker. |
 | 🎓 [PBL Workspace](https://github.com/SendhyKurniawan/projectbasedlearning) | Project-based learning platform for lecturers and students: courses, assignments, quizzes, grading. Laravel. |
