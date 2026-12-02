@@ -1,6 +1,6 @@
 # Hi, I'm Sendhy Kurniawan 👋
 
-Full-stack developer building web apps and games — mostly **Laravel** on the back end and **TypeScript** on the front.
+Full-stack developer building web apps, AI tools and games — mostly **Laravel** and **FastAPI** on the back end, **TypeScript** and **React** on the front.
 
 🌐 [kurniawansendhy.site](https://kurniawansendhy.site)
 
@@ -10,6 +10,9 @@ Full-stack developer building web apps and games — mostly **Laravel** on the b
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
 ![Filament](https://img.shields.io/badge/Filament-FDAE4B?style=flat&logo=laravel&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
@@ -22,6 +25,11 @@ Most of my client work is private. Case studies are on [my website](https://kurn
 
 | Project | What it is |
 |---------|------------|
+| 🔍 [Hoax Detector](https://github.com/SendhyKurniawan/HoaxDetector) | Checks news links and images for hoaxes: scrapes or OCRs the claim, searches for evidence, and has a local LLM give a verdict with sources. FastAPI + React. |
+| 🐉 [AI Dungeon Master](https://github.com/SendhyKurniawan/ai-dungeon-master) | Multiplayer text-based D&D with a local LLM as the Dungeon Master. FastAPI, Socket.IO, Docker. |
+| 🎓 [PBL Workspace](https://github.com/SendhyKurniawan/projectbasedlearning) | Project-based learning platform for lecturers and students: courses, assignments, quizzes, grading. Laravel. |
+| 🛒 [CouponExt](https://github.com/SendhyKurniawan/couponext) | Chrome MV3 extension that finds and auto-applies the best discount code at checkout (in progress). TypeScript. |
+| 😂 [AI Who Laughs](https://github.com/SendhyKurniawan/ai-who-laughs) | Real-time webcam emotion detection and a try-not-to-laugh trainer. DeepFace, OpenCV. |
 | 💼 [Portfolio](https://github.com/SendhyKurniawan/Portfolio) | My personal site — [kurniawansendhy.site](https://kurniawansendhy.site). |
 
 ## 📫 Contact
